@@ -71,4 +71,4 @@ STL-10 images are 96 × 96 and are enlarged for display and preprocessed for Ima
 
 ## Academic notes
 
-See [VIVA_NOTES.md](VIVA_NOTES.md) for the architecture, augmentation choices, metrics, limitations, and discussion prompts.
+The architecture, augmentation choices, metrics, and limitations are summarized in this README. The saved evaluation methodology and results are in [evaluation_report.md](outputs/evaluation_report.md).
