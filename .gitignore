@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+*.py[cod]
+*.pt
+*.pth
+*.onnx
+data/raw/
+data/cache/
+.env
+.idea/
+.vscode/
+Thumbs.db
+.chart-data-*/

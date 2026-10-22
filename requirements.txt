@@ -1,0 +1,12 @@
+streamlit>=1.50,<2
+streamlit-webrtc>=0.47,<1
+ultralytics>=8.4
+torch>=2.5
+torchvision>=0.20
+pillow>=10
+opencv-python>=4.10
+numpy>=1.26
+requests>=2.31
+pyarrow>=14
+matplotlib>=3.8
+pytest>=8
