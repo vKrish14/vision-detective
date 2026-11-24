@@ -1,6 +1,6 @@
 # Vision Detective
 
-A local Streamlit game and computer vision lab for exploring how controlled image transformations affect a pretrained classifier. Built for the Edge AI and Robotics: Data Center Vision course at Thapar Institute of Engineering and Technology.
+A local Streamlit game and computer vision lab for exploring how controlled image transformations affect a pretrained classifier. 
 
 ## Run on Windows
 
